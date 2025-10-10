@@ -1,0 +1,12 @@
+pipeline_settings:
+  project_name: "Capital Markets Control Engine"
+  version: "1.2.0"
+
+reconciliation_logic:
+  tolerance: 0.01  # Financial rounding tolerance
+  matching_keys: ["TRADE_ID"]
+  value_columns: ["NOTIONAL_AMT"]
+
+paths:
+  log_output: "logs/execution.log"
+  report_output: "outputs/exceptions/"
